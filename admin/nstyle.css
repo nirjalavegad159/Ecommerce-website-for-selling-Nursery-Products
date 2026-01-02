@@ -1,0 +1,49 @@
+body
+{
+	background-color:#edf372;
+	color:#00350e;
+	font-size:22px;
+}
+table
+{
+	background-color:#00350e;
+	color:#ffcb98;
+	border-radius:20px;
+	border-color:#432507;
+	border-style:groove;
+	box-shadow: 5px 5px 5px 5px black;
+}
+tr
+{
+	height:35px;
+}
+tr:hover
+{
+	background-color:#ecf4ac;
+	color:#00350e;
+	box-shadow: 5px 5px 5px 5px black;
+	border-radius:20px;
+}
+td
+{	
+	padding-left:20px;
+}
+.hading
+{
+	color:#800040;
+	font-size:40px;
+}
+.btn
+{
+	background-color:#ff9f40;
+	color:#00350e;
+	font:bold;
+	font-size:18px;
+	border-color:#0b0c02;
+	border-style:outset;
+}
+.hading2
+{
+	color:#FF0000;
+	font-size:60px;
+}

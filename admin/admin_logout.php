@@ -1,0 +1,11 @@
+<?php
+session_start();
+if(isset($_SESSION['adm'])=="")
+{
+	header("location:index.php?m2=2");
+	exit(0);
+}
+$_SESSION['adm']='';
+session_destroy();
+header("location:index.php");
+?>
